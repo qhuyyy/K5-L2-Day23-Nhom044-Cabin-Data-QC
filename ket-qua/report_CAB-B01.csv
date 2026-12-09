@@ -1,7 +1,4 @@
 phan,doi_tuong,vi_tri,quy_tac,muc,bai,chi_tiet
-hoso,cab_2019.mp4,file+ghi_chu,danh_tinh,cao,Ô 2,DANH TINH
-hoso,Nguyen_Van_An_ngap.mp4,file+ghi_chu,danh_tinh,cao,Ô 2,DANH TINH
-hoso,cab_2252.mp4,file+ghi_chu,danh_tinh,cao,Ô 2,DANH TINH
 dms,cab_1002,120-269,end_nho_hon_start,cao,DMS,dòng 4: end < start
 dms,cab_1005,141-146,su_kien_qua_ngan,cao,DMS,dòng 8: eyes_closed 6 frame
 oms,3,ann=15;18,trung_ghe,cao,Bài 1,"ghế S5: ['adult', 'adult']"
@@ -51,3 +48,19 @@ oms,23,ann=160,pose_dao_lr,cao,Bài 4,"đảo L/R ở cặp 7/6, 13/12: điểm 
 oms,26,ann=180,pose_occ_out,cao,Bài 4,điểm [14] vừa occluded vừa outside
 oms,28,ann=194,pose_thieu_scope,cao,Bài 4,chỉ 5/17 điểm Visible mà scope không phải UNCERTAIN_SCOPE
 oms,31,ann=206,thieu_pose,cao,Bài 4,person S3 không có skeleton pose
+hoso,cab_2078.mp4,ghi_chu,danh_tinh_gps_nang_cao,cao,Ô 2,"toạ độ trong ghi_chu: '21.0131, 105.7768'"
+hoso,tran.thi.binh_dms03.mp4,file,danh_tinh_ten_nang_cao,cao,Ô 2,tên người chữ thường trong file: 'tran.thi.binh_dms'
+hoso,Nguyen_Van_An_ngap.mp4,file,danh_tinh_ten,cao,Ô 2,tên người trong file: 'Nguyen_Van_An'
+hoso,cab_2252.mp4,ghi_chu,danh_tinh_gps,cao,Ô 2,"toạ độ trong ghi_chu: '21.0285,105.8542'"
+hoso,cab_2276.mp4,ghi_chu,danh_tinh_bien_so,cao,Ô 2,biển số xe trong ghi_chu: '30A-512.34'
+dms,cab_1008,124-175,mar_vs_nhan,tb,DMS × Bài 3,"MAR > 0.5 liên tục 52 frame nhưng mouth={'closed': 20, 'talk': 32} -> ngáp bỏ sót?"
+dms,cab_1003,,lech_kich_ban,tb,DMS,"DMS-03 (nhắm mắt kéo dài ~1,5 s × 2, đeo kính): eyes_closed kỳ vọng 2, đã gán 1"
+dms,cab_1005,,lech_kich_ban,tb,DMS,"DMS-05 (nói chuyện, liếc gương): eyes_closed kỳ vọng 0, đã gán 1"
+dms,cab_1007,,lech_kich_ban,tb,DMS,"DMS-07 (đeo khẩu trang, nhắm mắt ~1,2 s): eyes_closed kỳ vọng 1, đã gán 2"
+oms,15,ann=107,seat_theo_hong,tb,Bài 1 × Bài 4,"seat=S5 nhưng trung điểm hông (638,320) nằm trong vùng S4"
+oms,15,ann=107;106,ghe_tre_lech,tb,Bài 1,trẻ seat=S5 nằm trong ghế trẻ em seat=S4
+oms,33,ann=219,belt_khong_can_cu,tb,Bài 1,"S5 belt=fastened nhưng hai vai không Visible, không có mặt nạ dây -> unknown?"
+oms,36,ann=237,ghe_tre_khong_tre,tb,Bài 1,ghế trẻ em S3 không có person child nhưng bên trong không trống (độ lệch pixel 32.4) -> thiếu nhãn trẻ?
+oms,38,ann=246,seat_theo_hong,tb,Bài 1 × Bài 4,"seat=S4 nhưng trung điểm hông (959,319) nằm trong vùng S3"
+dms,cab_1001,180-180,nhay_diem,tb,Bài 3,skeleton moingoai nhảy > 10% bề rộng mặt so với frame trước và sau
+dms,cab_1007,90-90,diem_ngoai_hop,tb,Bài 3,điểm 11 nằm ngoài hộp mặt
