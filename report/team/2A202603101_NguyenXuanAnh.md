@@ -17,7 +17,7 @@ Tôi phụ trách kiểm tra phần **Hồ sơ** trong `src/kiem_cabin.py` (`tod
   - Kiểm tra `hoso/chia_tap.csv`: phát hiện `synth_trong_test` (`syn_0001.png`, `syn_0002.png`, `syn_0003.png`, issue I-037) và `ro_ri_nguoi` (người `P002` xuất hiện ở cả `train` và `test`, issue I-038).
   - Đếm ma trận phủ `o_thieu` trên clip `source=real` theo `(phu_kien, light)` so với `hoso/muc_tieu.json`: phát hiện thiếu ở 3 ô `khau_trang|nang_gat` (0/10), `khau_trang|dem_ir` (7/10), `khau_trang|ham` (8/10) (issue I-039).
 - **Tùy chọn nâng cao (`tuychon_danh_tinh_nang_cao`):**
-  - Bắt thêm tên dạng chữ thường `tran.thi.binh_dms03.mp4` (`danh_tinh_ten_nang_cao`, I-041), tọa độ không có chữ GPS ở `cab_2078.mp4` (`danh_tinh_gps_nang_cao`, I-043) và biển số xe `30A-512.34` ở `cab_2076.mp4`/`cab_2276.mp4` (`danh_tinh_bien_so`, I-044).
+  - Bắt thêm tên dạng chữ thường `tran.thi.binh_dms03.mp4` (`danh_tinh_ten_nang_cao`, I-041), tọa độ không có chữ GPS ở `cab_2078.mp4` (`danh_tinh_gps_nang_cao`, I-043) và biển số xe `30A-512.34` ở `cab_2276.mp4` (`danh_tinh_bien_so`, I-044).
   - Kiểm tra kỹ không cờ nhầm chuỗi `"GPS tắt"` khi không kèm tọa độ thật.
 - **Kiểm chéo:** Đối chiếu bảng `manifest.csv`, `phieu_dong_y.csv`, `chia_tap.csv` cho các issue I-031 đến I-044 trong `ket-qua/issue_list.csv` và kiểm chéo phần tổng hợp của Lê Ngọc Dũng.
 
