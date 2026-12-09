@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,3,Viết và kiểm tra quy tắc đếm ma trận phủ theo muc_tieu.json phát hiện thiếu 3 ô khẩu trang (I-039),Bổ sung bước lọc clip mất phiếu trước khi đếm lại ma trận phủ
+Synthetic & domain gap,Day 17–18,3,Bắt được 3 ảnh synthetic lọt vào tập test (I-037) và không cờ nhầm phiếu đồng ý cho synthetic,Ôn lại quy ước synthetic trong chia_tap.csv
+Pipeline & active learning,Day 19,2,Hiểu luồng ưu tiên từ Ô 2 (pháp lý) đến Ô 3 (chia tập) và Ô 1 (độ phủ),Đọc lại cách phối hợp với team model khi tách tập theo person_id
+Road elements & SVM,Day 20,2,Nắm được cách viết hàm kiểm tra tách biệt và kiểm thử bằng unit test,Ôn lại nội dung Day 20
+Gán nhãn DMS & OMS,Day 21–22,2,Hiểu các mã quy tắc DMS/OMS khi kiểm chéo issue_list.csv và group_report.md,Thực hành mở thêm 2 ảnh OMS bằng xem.py oms
+"Cabin: thu, đồng ý, script QC",Day 23,3,"Hoàn thành TODO-1, TODO-2 và danh tính nâng cao trong kiem_cabin.py, qua tests/test_prompt_ai.py",Nộp tệp Ô 5 và URL fork public lên LMS trước hạn

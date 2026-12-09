@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,2,Hiểu cấu trúc camera trần mới của lô CAB-B01 thông qua so_do_ghe.json,Ghi nhớ luôn đọc vùng ghế từ file cấu hình của từng lô
+Synthetic & domain gap,Day 17–18,2,Nhận biết rủi ro ngưỡng độ lệch pixel cố định khi áp dụng lên ảnh có hoa văn ghế phức tạp,Tìm hiểu thêm cách chuẩn hóa độ tương phản trước khi đo
+Pipeline & active learning,Day 19,2,Thực hành mở toàn bộ 15 cờ OMS và thêm mẫu ảnh sạch để đánh giá lỗi bỏ lọt,Ghi chú các loại lỗi script chưa bắt được như box lỏng
+Road elements & SVM,Day 20,2,Áp dụng tính toán IoU giữa các mặt nạ dây và kiểm tra tọa độ điểm nằm trong vùng box,Ôn lại cách xử lý hình học cho COCO polygon/bbox
+Gán nhãn DMS & OMS,Day 21–22,3,Mở và xác nhận đủ 14 ảnh OMS bị cờ (I-001 đến I-014) theo đúng quy ước L/R và seat theo hông,Ôn lại quy định can_review=true đối với child box
+"Cabin: thu, đồng ý, script QC",Day 23,3,"Hoàn thành TODO-6, TODO-7 và OMS nâng cao trong kiem_cabin.py không cờ nhầm ca khoanh tay và ghế trống",Nộp tệp Ô 5 và URL fork public lên LMS trước hạn

@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,3,Tổng hợp đầy đủ kết quả ma trận phủ và thiếu hụt 3 ô khẩu trang vào Ô 4 để đề xuất thu bổ sung,Theo dõi kế hoạch thu bổ sung clip khẩu trang × nắng gắt/đêm IR/hầm
+Synthetic & domain gap,Day 17–18,2,Hiểu lý do tách synthetic khỏi tập test và nêu rõ trong lý do Rework ở group_report.md,Xem lại tác động của domain gap khi đánh giá trên tập test
+Pipeline & active learning,Day 19,3,Thiết kế quy trình kiểm tra 100% cờ và kiểm mẫu ngoài cờ để đưa ra quyết định Rework có dẫn chứng,Chuẩn bị checklist nghiệm thu lại sau khi Annotator sửa lỗi
+Road elements & SVM,Day 20,2,Biết cách đọc và đối chiếu kết quả thực thi script với bộ test tự động,Ôn lại kiến thức nền của GĐ2
+Gán nhãn DMS & OMS,Day 21–22,3,Gom nhóm 65 cờ thành 44 issue rõ gốc lỗi trong issue_list.csv kèm ảnh cắt và điều khoản guideline,Rà lại toàn bộ cột viec_can_lam trước khi bàn giao cho Annotator
+"Cabin: thu, đồng ý, script QC",Day 23,3,"Hoàn thiện issue_list.csv, group_report.md (Ô 4) và prompt_ai.md đủ 4 phần với 5 ca sai/5 ca đúng",Nộp tệp Ô 5 và URL fork public lên LMS trước hạn

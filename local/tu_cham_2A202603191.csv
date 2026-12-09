@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,2,Đối chiếu số lượng sự kiện thực tế với kịch bản thu thập DMS-01 đến DMS-08,Ôn lại quy tắc kiểm tra thiếu dữ liệu theo kịch bản
+Synthetic & domain gap,Day 17–18,2,Phân biệt được ảnh hưởng của phụ kiện (kính gây lóa) lên độ chính xác điểm mí Bài 3,Xem lại cách đặt ngưỡng thích nghi theo từng người
+Pipeline & active learning,Day 19,2,Biết cách ưu tiên mở ảnh/biểu đồ các ca cờ mức cao trước khi quyết định sửa nhãn,Thử chạy lại script sau khi chỉnh sửa mẫu giả định
+Road elements & SVM,Day 20,2,Hiểu cách chuẩn hóa tọa độ tương đối theo hộp mặt khi kiểm tra điểm ngoài hộp,Ôn lại các bài trước Day 21
+Gán nhãn DMS & OMS,Day 21–22,3,Xác nhận đúng toàn bộ cờ DMS/Bài 3 (I-015 đến I-030) và phân biệt được lỗi điểm vs lỗi nhãn ở cab_1003,Kiểm tra thêm các frame lân cận khi điểm bị nhảy đột ngột
+"Cabin: thu, đồng ý, script QC",Day 23,3,"Hoàn thành TODO-3, TODO-4, TODO-5 cùng MAR/kịch bản và vị trí Bài 3 trong kiem_cabin.py",Nộp tệp Ô 5 và URL fork public lên LMS trước hạn
