@@ -1,6 +1,6 @@
 # Hồ sơ gói dữ liệu cabin GĐ2 — Ô 4: QC tự động (lô CAB-B01)
 
-Người lập: Nhóm 044   Ngày: 2026-12-09   Guideline: Day21-DMS Gán nhãn và kiểm tra · Day22-OMS và kiểm tra
+Người lập: Nhóm 044 (tổng hợp: Lê Ngọc Dũng)   Ngày: 2026-12-09   Guideline: Day21-DMS Gán nhãn và kiểm tra · Day22-OMS và kiểm tra
 
 Report: `ket-qua/report_CAB-B01.csv`, sinh bằng `python src/kiem_cabin.py lo/CAB-B01 --out ket-qua/report_CAB-B01.csv` (65 cờ).
 Trên lô luyện CAB-L01, script đạt precision 100% và recall 100% (26/26) ở phần bắt buộc. Phần điểm cộng đạt recall 5/5, precision 71%.
